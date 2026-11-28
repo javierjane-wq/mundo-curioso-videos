@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Metes la mano", "en *la bañera*…"], "voz": "Metes la mano en la bañera."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["…y al rato tus dedos", "*se arrugan*"], "voz": "Y tus dedos se arrugan."},
+    {"inicio": 5.0, "fin": 7.4,  "lineas": ["Pero no es", "*por el agua*…"], "voz": "Pero no es el agua…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡NERVIOS!*"], "estilo": "grande", "voz": "¡Tus nervios!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Estrechan los vasos", "y la piel *se pliega*"], "posicion": "debajo"}
+  ]
+}
