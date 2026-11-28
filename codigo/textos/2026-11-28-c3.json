@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Una *medalla de oro*", "de los Juegos Olímpicos"], "voz": "Mira, una medalla de oro olímpica."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Parece de oro", "*macizo*…"], "voz": "Parece de oro macizo."},
+    {"inicio": 5.0, "fin": 7.4,  "lineas": ["…pero mira", "lo que hay *dentro*…"], "voz": "Pero mira lo que hay dentro…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡PLATA!*"], "estilo": "grande", "voz": "¡Plata!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Solo lleva *6 g*", "de oro por fuera"], "posicion": "debajo"}
+  ]
+}
