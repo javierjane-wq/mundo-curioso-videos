@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.2,  "lineas": ["Este *pino* vive", "en las montañas", "de California"], "voz": "Este pino vive en California."},
+    {"inicio": 2.2, "fin": 4.5,  "lineas": ["Crece *despacito*,", "entre nieve", "y viento helado"], "voz": "Crece despacito, entre nieve."},
+    {"inicio": 4.5, "fin": 6.8,  "lineas": ["…y es *más viejo*", "que las pirámides"], "voz": "Y es más viejo que las pirámides."},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*4.800 AÑOS*"], "estilo": "grande", "voz": "¡Cuatro mil ochocientos!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["Es el árbol vivo", "*más viejo* medido"], "posicion": "debajo"}
+  ]
+}
