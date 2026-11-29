@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["¡Mira, una", "*estrella fugaz*!"], "voz": "¡Mira, una estrella fugaz!"},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["No es una estrella:", "es una *piedrecita*", "que arde en el aire"], "voz": "No es una estrella, es una piedrecita que arde."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["¿Y qué *tamaño*", "crees que tiene?"], "voz": "¿Y qué tamaño crees que tiene?"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡UN GRANITO!*"], "estilo": "grande", "voz": "¡Un granito!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["La mayoría, como", "un *grano de arena*"], "posicion": "debajo"}
+  ]
+}
