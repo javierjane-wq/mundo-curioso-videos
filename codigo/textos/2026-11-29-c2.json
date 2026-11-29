@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este metal se", "llama *GALIO*"], "voz": "Este metal brillante se llama galio."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["Parece *duro*", "como cualquier", "otro metal…"], "voz": "Parece duro, como cualquier otro metal."},
+    {"inicio": 5.0, "fin": 7.0,  "lineas": ["…pero si lo pones", "en tu *mano*…"], "voz": "Pero si lo pones en tu mano…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡SE DERRITE!*"], "estilo": "grande", "voz": "¡Se derrite!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Se funde a solo", "*29,8 °C*"], "posicion": "debajo"}
+  ]
+}
