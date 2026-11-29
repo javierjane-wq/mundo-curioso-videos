@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Este *DROMEDARIO*", "cruza el desierto"], "voz": "Este dromedario cruza el desierto."},
+    {"inicio": 2.3, "fin": 5.0,  "lineas": ["Todos creen que", "su *joroba* guarda", "*agua*…"], "voz": "Todos creen que su joroba guarda agua."},
+    {"inicio": 5.0, "fin": 7.0,  "lineas": ["…pero si miramos", "*por dentro*…"], "voz": "Pero si miramos por dentro…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡GRASA!*"], "estilo": "grande", "voz": "¡Es grasa!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Hasta *36 kg*", "de reserva de energía"], "posicion": "debajo"}
+  ]
+}
