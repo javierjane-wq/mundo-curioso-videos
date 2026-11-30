@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["El *faro* de", "*Alejandría*, Egipto"], "voz": "El faro de Alejandría, en Egipto."},
+    {"inicio": 2.3, "fin": 4.5,  "lineas": ["De noche, su *fuego*", "guiaba a los barcos"], "voz": "Su fuego guiaba a los barcos."},
+    {"inicio": 4.5, "fin": 7.0,  "lineas": ["Solo las *pirámides*", "eran más altas…"], "voz": "Solo las pirámides eran más altas."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*+100 METROS*"], "estilo": "grande", "voz": "¡Más de cien!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Como un edificio", "de *30 pisos*"], "posicion": "debajo"}
+  ]
+}
