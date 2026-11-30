@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Mira las *VENAS*", "de tu muñeca"], "voz": "Fíjate bien en las venas de tu muñeca."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Parecen *AZULES*…", "¿verdad?"], "voz": "Parecen azules, ¿a que sí?"},
+    {"inicio": 5.0, "fin": 7.5,  "lineas": ["…pero si miras", "*DENTRO*…"], "voz": "Pero si miras dentro…"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["*¡ROJA!*"], "estilo": "grande", "voz": "¡Roja!"},
+    {"inicio": 7.7, "fin": 10.1, "lineas": ["La sangre es roja:", "la piel solo deja", "ver la luz *azul*"], "posicion": "debajo"}
+  ]
+}
