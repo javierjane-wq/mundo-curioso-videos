@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["Una pelota de *tenis*", "encima de un *balón*"],
+     "voz": "Pon una pelota de tenis encima de un balón."},
+    {"inicio": 2.5,  "fin": 4.8,  "lineas": ["Las sueltas *juntas*", "desde esta altura…"],
+     "voz": "Suéltalas juntas."},
+    {"inicio": 4.8,  "fin": 6.6,  "lineas": ["El *balón* bota y le", "pasa *su energía*…"],
+     "voz": "El balón le pasa su energía…"},
+    {"inicio": 6.6,  "fin": 10.1, "lineas": ["*3 O 4 VECES*"], "estilo": "grande",
+     "voz": "¡Sale disparada!"},
+    {"inicio": 6.8,  "fin": 10.1, "lineas": ["más alto que desde", "donde *la soltaste*"], "posicion": "debajo"}
+  ]
+}
