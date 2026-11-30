@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["En *1943*, a un", "ingeniero se le cayó", "un *muelle*…"],
+     "voz": "En mil novecientos cuarenta y tres, a un ingeniero se le cayó un muelle…"},
+    {"inicio": 2.5,  "fin": 4.9,  "lineas": ["…pero no se paró:", "¡*bajó andando*!"],
+     "voz": "¡y bajó andando!"},
+    {"inicio": 4.9,  "fin": 7.0,  "lineas": ["Lo hicieron *juguete*", "y en su estreno…"],
+     "voz": "Ya de juguete, vendieron…"},
+    {"inicio": 7.0,  "fin": 10.1, "lineas": ["*400*"], "estilo": "grande",
+     "voz": "¡Cuatrocientos!"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["vendidos en *90 min*", "en una tienda (1945)"], "posicion": "debajo"}
+  ]
+}
