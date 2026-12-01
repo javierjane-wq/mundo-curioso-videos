@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["*Marte*, el", "planeta rojo"], "voz": "Marte, el planeta rojo."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["¿Por qué es rojo?", "Tiene mucho *hierro*"], "voz": "¿Por qué? Tiene mucho hierro."},
+    {"inicio": 5.0, "fin": 7.4,  "lineas": ["…y el hierro,", "como un *clavo*…"], "voz": "Y ese hierro, como un clavo…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡OXIDADO!*"], "estilo": "grande", "voz": "¡Se oxidó!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Su polvo rojo es", "*óxido de hierro*"], "posicion": "debajo"}
+  ]
+}
