@@ -1,0 +1,50 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {
+      "inicio": 0,
+      "fin": 2.4,
+      "lineas": [
+        "Esta hoja es",
+        "*VERDE*…"
+      ],
+      "voz": "Esta hoja es verde, ¿verdad?"
+    },
+    {
+      "inicio": 2.4,
+      "fin": 4.9,
+      "lineas": [
+        "Su *clorofila*",
+        "tapa otro color"
+      ],
+      "voz": "Su clorofila tapa otro color."
+    },
+    {
+      "inicio": 4.9,
+      "fin": 7.3,
+      "lineas": [
+        "En otoño",
+        "*se rompe*…"
+      ],
+      "voz": "Pero en otoño se rompe..."
+    },
+    {
+      "inicio": 7.3,
+      "fin": 10.1,
+      "lineas": [
+        "*AMARILLO*"
+      ],
+      "estilo": "grande",
+      "voz": "¡Estaba ahí!"
+    },
+    {
+      "inicio": 7.6,
+      "fin": 10.1,
+      "lineas": [
+        "Escondido bajo",
+        "el verde *todo el año*"
+      ],
+      "posicion": "debajo"
+    }
+  ]
+}
