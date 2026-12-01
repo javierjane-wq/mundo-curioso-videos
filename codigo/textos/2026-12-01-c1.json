@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Un *zorro ártico*", "en pleno verano"], "voz": "Un zorro ártico, en pleno verano."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["Su pelo es", "*marrón* como la tierra"], "voz": "Su pelo es marrón, como la tierra."},
+    {"inicio": 5.0, "fin": 7.3,  "lineas": ["…pero cuando", "llega la *nieve*…"], "voz": "Pero llega la nieve…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡BLANCO!*"], "estilo": "grande", "voz": "¡Blanco!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Cambia de pelaje", "para *camuflarse*"], "posicion": "debajo"}
+  ]
+}
