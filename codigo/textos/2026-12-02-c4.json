@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["¿Te crujes", "los *nudillos*?"], "voz": "¿Te crujes los nudillos?"},
+    {"inicio": 2.5,  "fin": 5.0,  "lineas": ["Dentro hay un *líquido*", "que los engrasa"], "voz": "Dentro hay un líquido que los engrasa."},
+    {"inicio": 5.0,  "fin": 7.4,  "lineas": ["Al estirar el dedo,", "los huesos *se separan*…"], "voz": "Al estirar el dedo, los huesos se separan…"},
+    {"inicio": 7.4,  "fin": 10.1, "lineas": ["*¡CRAC!*"], "estilo": "grande", "voz": "¡Y crac!"},
+    {"inicio": 7.6,  "fin": 10.1, "lineas": ["Se forma de golpe", "una *burbuja de gas*"], "posicion": "debajo"}
+  ]
+}
