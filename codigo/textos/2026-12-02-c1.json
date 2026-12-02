@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.6, "lineas": ["En *1854* subir", "en ascensor", "daba *miedo*"],
+     "voz": "Los primeros ascensores daban miedo."},
+    {"inicio": 2.6, "fin": 5.0, "lineas": ["Si la *cuerda*", "se rompía… ¡caías!"],
+     "voz": "Si la cuerda se rompía, caías."},
+    {"inicio": 5.0, "fin": 7.4, "lineas": ["Su inventor subió", "y mandó *cortarla*…"],
+     "voz": "Su inventor mandó cortarla..."},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡NO CAYÓ!*"], "estilo": "grande",
+     "voz": "¡No cayó!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Su *freno* de seguridad", "lo paró en seco"], "posicion": "debajo"}
+  ]
+}
