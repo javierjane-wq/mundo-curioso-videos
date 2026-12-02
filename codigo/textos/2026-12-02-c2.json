@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["Un *globo* encima", "de una *vela*…"],
+     "voz": "¿Un globo sobre una vela?"},
+    {"inicio": 2.5, "fin": 4.6, "lineas": ["Con aire dentro:", "*¡PUM!*"],
+     "voz": "Con aire, ¡explota!"},
+    {"inicio": 4.6, "fin": 7.4, "lineas": ["Pero si está lleno", "de *agua*…"],
+     "voz": "Pero lleno de agua..."},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡AGUANTA!*"], "estilo": "grande",
+     "voz": "¡Aguanta!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["No explota: el *agua*", "absorbe el calor"], "posicion": "debajo"}
+  ]
+}
