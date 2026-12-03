@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["Esta piña de", "*pino contorta*", "está *sellada*"], "voz": "Esta piña de pino contorta está sellada con resina."},
+    {"inicio": 2.5,  "fin": 5.0,  "lineas": ["Puede pasar *años*", "sin abrirse"], "voz": "Puede pasar años sin abrirse."},
+    {"inicio": 5.0,  "fin": 7.4,  "lineas": ["Hasta que llega", "un *incendio*…"], "voz": "Hasta que llega un incendio…"},
+    {"inicio": 7.4,  "fin": 10.1, "lineas": ["*45 °C*"], "estilo": "grande", "voz": "¡Y se abre!"},
+    {"inicio": 7.6,  "fin": 10.1, "lineas": ["La *resina* se derrite", "y suelta las semillas"], "posicion": "debajo"}
+  ]
+}
