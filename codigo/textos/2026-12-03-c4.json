@@ -1,0 +1,50 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {
+      "inicio": 0,
+      "fin": 2.4,
+      "lineas": [
+        "¿Cuánto mide un",
+        "*castillo de arena*?"
+      ],
+      "voz": "¿Cuánto mide un castillo de arena?"
+    },
+    {
+      "inicio": 2.4,
+      "fin": 5.0,
+      "lineas": [
+        "Suele caber",
+        "en *un cubo*…"
+      ],
+      "voz": "Suele caber en un cubo."
+    },
+    {
+      "inicio": 5.0,
+      "fin": 7.2,
+      "lineas": [
+        "…pero en *Dinamarca*",
+        "hicieron este"
+      ],
+      "voz": "Pero en Dinamarca hicieron este."
+    },
+    {
+      "inicio": 7.2,
+      "fin": 10.1,
+      "lineas": [
+        "*21 METROS*"
+      ],
+      "estilo": "grande",
+      "voz": "¡Veintiún metros!"
+    },
+    {
+      "inicio": 7.4,
+      "fin": 10.1,
+      "lineas": [
+        "El más alto",
+        "del mundo (2021)"
+      ],
+      "posicion": "debajo"
+    }
+  ]
+}
