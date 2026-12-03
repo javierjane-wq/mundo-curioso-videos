@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["Esto es *PLUTÓN*,", "lejísimos del Sol"], "voz": "Esto es Plutón, lejísimos del Sol."},
+    {"inicio": 2.5,  "fin": 5.0,  "lineas": ["En *2015* una sonda", "lo visitó por fin"], "voz": "En dos mil quince, una sonda lo visitó."},
+    {"inicio": 5.0,  "fin": 7.2,  "lineas": ["Y en sus fotos", "apareció…"], "voz": "Y en sus fotos apareció…"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["*CORAZÓN*"], "estilo": "grande", "voz": "¡Un corazón!"},
+    {"inicio": 7.4,  "fin": 10.1, "lineas": ["De *hielo* y unos", "*1.590 km* de ancho"], "posicion": "debajo"}
+  ]
+}
