@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.6,  "lineas": ["En la isla de *PASCUA*", "hay cabezas gigantes"], "voz": "En la isla de Pascua hay cabezas gigantes."},
+    {"inicio": 2.6,  "fin": 5.0,  "lineas": ["Parecen solo", "*CABEZAS*…"], "voz": "Parecen solo cabezas, ¿verdad?"},
+    {"inicio": 5.0,  "fin": 7.2,  "lineas": ["…pero bajo", "*la tierra*…"], "voz": "Pero bajo la tierra…"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["*¡CUERPO!*"], "estilo": "grande", "voz": "¡Tienen cuerpo!"},
+    {"inicio": 7.4,  "fin": 10.1, "lineas": ["La tierra las cubrió", "hasta los *hombros*"], "posicion": "debajo"}
+  ]
+}
