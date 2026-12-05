@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.2,  "lineas": ["¿Qué pesa más:", "una *FRESA*", "o un *MÓVIL*?"],
+     "voz": "¿Qué pesa más, una fresa o un móvil?"},
+    {"inicio": 2.2,  "fin": 4.4,  "lineas": ["Normalmente", "gana el *móvil*…"],
+     "voz": "Normalmente gana el móvil."},
+    {"inicio": 4.4,  "fin": 7.0,  "lineas": ["…pero en Israel", "creció *esta*…"],
+     "voz": "Pero en Israel creció esta fresa."},
+    {"inicio": 7.0,  "fin": 10.1, "lineas": ["*289 g*"], "estilo": "grande",
+     "voz": "¡Gana la fresa!"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["La fresa más", "*pesada* del mundo"], "posicion": "debajo"}
+  ]
+}
