@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["Esto es piedra", "*PÓMEZ*: lava", "de un volcán"],
+     "voz": "Esto es piedra pómez, lava de un volcán."},
+    {"inicio": 2.5,  "fin": 5.0,  "lineas": ["Una piedra normal", "se *HUNDE*…"],
+     "voz": "Una piedra normal se hunde."},
+    {"inicio": 5.0,  "fin": 7.4,  "lineas": ["…pero si lanzas", "la *pómez*…"],
+     "voz": "Pero si lanzas la pómez…"},
+    {"inicio": 7.4,  "fin": 10.1, "lineas": ["*¡FLOTA!*"], "estilo": "grande",
+     "voz": "¡Flota!"},
+    {"inicio": 7.6,  "fin": 10.1, "lineas": ["Está llena de", "*burbujas* de gas"], "posicion": "debajo"}
+  ]
+}
