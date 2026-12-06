@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Soplas una *VELA*", "y sale humo…"], "voz": "Soplas una vela y sale humo."},
+    {"inicio": 2.3, "fin": 4.7,  "lineas": ["Ese humo es", "*cera en gas*"], "voz": "Ese humo es cera en gas."},
+    {"inicio": 4.7, "fin": 7.2,  "lineas": ["Acerca una cerilla", "*al humo*…"], "voz": "Acércale una cerilla al humo."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡SALTA!*"], "estilo": "grande", "voz": "¡Salta!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["La llama baja por", "el humo hasta la mecha"], "posicion": "debajo"}
+  ]
+}
