@@ -1,0 +1,50 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {
+      "inicio": 0,
+      "fin": 2.4,
+      "lineas": [
+        "Cambridge, 1991:",
+        "esta *cafetera*…"
+      ],
+      "voz": "Cambridge, mil novecientos noventa y uno."
+    },
+    {
+      "inicio": 2.4,
+      "fin": 4.7,
+      "lineas": [
+        "Iban a por café",
+        "y… *¡VACÍA!*"
+      ],
+      "voz": "Iban a por café y estaba vacía."
+    },
+    {
+      "inicio": 4.7,
+      "fin": 6.9,
+      "lineas": [
+        "…así que le pusieron",
+        "una *cámara*"
+      ],
+      "voz": "Así que le pusieron una cámara."
+    },
+    {
+      "inicio": 6.9,
+      "fin": 10.1,
+      "lineas": [
+        "1.ª WEBCAM"
+      ],
+      "estilo": "grande",
+      "voz": "¡La primera webcam!"
+    },
+    {
+      "inicio": 7.1,
+      "fin": 10.1,
+      "lineas": [
+        "La veían en directo",
+        "desde su ordenador"
+      ],
+      "posicion": "debajo"
+    }
+  ]
+}
