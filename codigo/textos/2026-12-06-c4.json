@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Tu esqueleto tiene", "*206 huesos*"],
+     "voz": "Tu esqueleto tiene doscientos seis huesos."},
+    {"inicio": 2.4, "fin": 4.6,  "lineas": ["¿Sabes dónde está", "*la mayoría*?"],
+     "voz": "¿Sabes dónde está la mayoría?"},
+    {"inicio": 4.6, "fin": 6.8,  "lineas": ["Ni en el *cráneo*…", "ni en las *costillas*…"],
+     "voz": "Ni en el cráneo, ni en las costillas."},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*106*"], "estilo": "grande",
+     "voz": "¡En manos y pies!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["huesos están en tus", "*manos* y *pies*"], "posicion": "debajo"}
+  ]
+}
