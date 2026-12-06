@@ -1,0 +1,50 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {
+      "inicio": 0,
+      "fin": 2.3,
+      "lineas": [
+        "El *COLISEO*",
+        "de Roma, lleno…"
+      ],
+      "voz": "El Coliseo de Roma, lleno de gente."
+    },
+    {
+      "inicio": 2.3,
+      "fin": 4.8,
+      "lineas": [
+        "…y todos",
+        "*asándose* al sol"
+      ],
+      "voz": "Y todos, asándose al sol."
+    },
+    {
+      "inicio": 4.8,
+      "fin": 7.0,
+      "lineas": [
+        "Pero unos *marineros*",
+        "tiran de las cuerdas…"
+      ],
+      "voz": "Pero unos marineros tiran…"
+    },
+    {
+      "inicio": 7.0,
+      "fin": 10.1,
+      "lineas": [
+        "*¡TOLDO!*"
+      ],
+      "estilo": "grande",
+      "voz": "¡Toldo gigante!"
+    },
+    {
+      "inicio": 7.2,
+      "fin": 10.1,
+      "lineas": [
+        "Un techo de tela",
+        "contra el sol"
+      ],
+      "posicion": "debajo"
+    }
+  ]
+}
