@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5, "lineas": ["*NEPTUNO* se", "descubrió en *1846*"],
+     "voz": "Neptuno, descubierto en mil ochocientos cuarenta y seis."},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["Allí un año dura", "*165 años*"],
+     "voz": "Allí un año dura ciento sesenta y cinco años."},
+    {"inicio": 5.0, "fin": 7.4, "lineas": ["Y desde entonces", "*solo* ha dado…"],
+     "voz": "Y desde entonces…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*1 VUELTA*"], "estilo": "grande",
+     "voz": "¡Una vuelta!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["La completó", "en *2011*"], "posicion": "debajo"}
+  ]
+}
