@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.6,  "lineas": ["Año *776 a. C.*:", "primeros Juegos", "*Olímpicos*"],
+     "voz": "Grecia, hace casi tres mil años: los primeros Juegos Olímpicos."},
+    {"inicio": 2.6, "fin": 4.9,  "lineas": ["Hoy hay *cientos*", "de pruebas…"],
+     "voz": "Hoy hay cientos de pruebas."},
+    {"inicio": 4.9, "fin": 7.2,  "lineas": ["…pero aquellos", "Juegos tenían…"],
+     "voz": "Pero aquellos tenían solo…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡1 PRUEBA!*"], "estilo": "grande",
+     "voz": "¡Una carrera!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Una carrera de", "unos *192 metros*"], "posicion": "debajo"}
+  ]
+}
