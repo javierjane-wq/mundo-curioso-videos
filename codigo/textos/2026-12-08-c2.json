@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Tu sangre lleva", "un *METAL* dentro"],
+     "voz": "Tu sangre lleva un metal escondido."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Es *HIERRO*, en tus", "glóbulos rojos"],
+     "voz": "Es hierro, en tus glóbulos rojos."},
+    {"inicio": 5.0, "fin": 7.3,  "lineas": ["Si juntaras todo", "el de tu *cuerpo*…"],
+     "voz": "Si juntaras todo el de tu cuerpo…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡UN CLAVO!*"], "estilo": "grande",
+     "voz": "¡Un clavo!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Unos *3-4 gramos*,", "como un clavo pequeño"], "posicion": "debajo"}
+  ]
+}
