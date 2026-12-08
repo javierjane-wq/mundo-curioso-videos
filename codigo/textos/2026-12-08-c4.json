@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.7,  "lineas": ["En *1886* un barco", "lanza al mar", "una *botella*"],
+     "voz": "Un barco tira esta botella al mar."},
+    {"inicio": 2.7, "fin": 5.0,  "lineas": ["Dentro, una *nota*", "para estudiar", "las corrientes"],
+     "voz": "Lleva una nota científica."},
+    {"inicio": 5.0, "fin": 7.4,  "lineas": ["Acaba enterrada", "en *Australia*…"],
+     "voz": "Pasan ciento treinta y un años…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡131 AÑOS!*"], "estilo": "grande",
+     "voz": "¡Récord!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["El mensaje en botella", "*más antiguo*"], "posicion": "debajo"}
+  ]
+}
