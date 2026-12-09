@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Esta *rana*", "acaba de cazar…"], "voz": "Esta rana acaba de cazar una mosca."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["No puede *masticar*:", "se la traga entera"], "voz": "No puede masticar, se la traga entera."},
+    {"inicio": 4.9, "fin": 7.0,  "lineas": ["¿Y sabes qué usa", "para *empujarla*?"], "voz": "¿Y sabes qué usa para empujarla?"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["¡LOS OJOS!"], "estilo": "grande", "voz": "¡Los ojos!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Los hunde y así", "empuja la comida"], "posicion": "debajo"}
+  ]
+}
