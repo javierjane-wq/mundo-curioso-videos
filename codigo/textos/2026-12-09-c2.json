@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Dos latas de", "*refresco* al agua"], "voz": "Dos refrescos caen al agua."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["Una *normal* y", "otra *sin azúcar*"], "voz": "Una normal y otra sin azúcar."},
+    {"inicio": 4.9, "fin": 7.2,  "lineas": ["¿Por qué la normal", "se *hunde*?"], "voz": "¿Por qué la normal se hunde?"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["39 g"], "estilo": "grande", "voz": "¡Por su azúcar!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["de *azúcar* disuelto", "la hunden al fondo"], "posicion": "debajo"}
+  ]
+}
