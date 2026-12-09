@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Un *RAYO* cae", "en la arena"], "voz": "Un rayo cae en la arena."},
+    {"inicio": 2.3, "fin": 4.8,  "lineas": ["Está tan caliente", "que la *DERRITE*"], "voz": "Tan caliente que la derrite."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["¿Y qué queda", "*bajo la duna*?"], "voz": "¿Y qué queda bajo la duna?"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["¡VIDRIO!"], "estilo": "grande", "voz": "¡Es vidrio!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Un tubo *hueco*:", "una *fulgurita*"], "posicion": "debajo"}
+  ]
+}
