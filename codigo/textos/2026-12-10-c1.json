@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.4,  "lineas": ["Napoleón tiene", "fama de *bajito*…"],
+     "voz": "Napoleón tiene fama de bajito."},
+    {"inicio": 2.4,  "fin": 5.0,  "lineas": ["Las caricaturas", "*inglesas* lo", "dibujaban enano"],
+     "voz": "Los dibujantes ingleses lo pintaban diminuto."},
+    {"inicio": 5.0,  "fin": 7.3,  "lineas": ["…pero si lo", "*medimos* de verdad…"],
+     "voz": "Pero si lo medimos de verdad…"},
+    {"inicio": 7.3,  "fin": 10.1, "lineas": ["*¡NORMAL!*"], "estilo": "grande",
+     "voz": "¡Era normal!"},
+    {"inicio": 7.5,  "fin": 10.1, "lineas": ["Unos 1,68 m: la", "*media* de su época", "o algo más"], "posicion": "debajo"}
+  ]
+}
