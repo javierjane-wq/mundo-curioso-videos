@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.3,  "lineas": ["Un *globo*", "de aire caliente…"],
+     "voz": "Este globo de aire caliente despega."},
+    {"inicio": 2.3,  "fin": 4.6,  "lineas": ["Sube y sube", "*sobre las nubes*"],
+     "voz": "Sube más alto que las nubes."},
+    {"inicio": 4.6,  "fin": 6.9,  "lineas": ["…y deja *debajo*", "a los *aviones*"],
+     "voz": "¡Y deja atrás a los aviones!"},
+    {"inicio": 6.9,  "fin": 10.1, "lineas": ["*21 KM*"], "estilo": "grande",
+     "voz": "¡Veintiún kilómetros!"},
+    {"inicio": 7.1,  "fin": 10.1, "lineas": ["Récord de 2005:", "¡el *doble* de alto", "que un avión!"], "posicion": "debajo"}
+  ]
+}
