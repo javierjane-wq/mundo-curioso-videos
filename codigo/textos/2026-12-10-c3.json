@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.3,  "lineas": ["Un *tranvía*", "bajo la nieve"],
+     "voz": "Un tranvía avanza bajo la nieve."},
+    {"inicio": 2.3,  "fin": 4.6,  "lineas": ["El conductor", "limpia el cristal", "*con la mano*"],
+     "voz": "El conductor limpia el cristal a mano."},
+    {"inicio": 4.6,  "fin": 6.8,  "lineas": ["…pero *Mary*", "*Anderson* inventó…"],
+     "voz": "Pero Mary Anderson inventó…"},
+    {"inicio": 6.8,  "fin": 10.1, "lineas": ["*1903*"], "estilo": "grande",
+     "voz": "¡El limpiaparabrisas!"},
+    {"inicio": 7.0,  "fin": 10.1, "lineas": ["¡El *limpiaparabrisas*!", "lo patentó una *mujer*"], "posicion": "debajo"}
+  ]
+}
