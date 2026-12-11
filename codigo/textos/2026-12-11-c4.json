@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["Una gota de *VIDRIO*", "enfriada en agua"],
+     "voz": "Esta gota es vidrio enfriado de golpe en agua."},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["Su cabeza aguanta", "*MARTILLAZOS*"],
+     "voz": "Su cabeza aguanta martillazos."},
+    {"inicio": 5.0, "fin": 7.1, "lineas": ["…pero si le cortas", "*la cola*…"],
+     "voz": "Pero si le cortas la cola…"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["*¡POLVO!*"], "estilo": "grande",
+     "voz": "¡Estalla en polvo!"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["Estalla entera", "en *microsegundos*"], "posicion": "debajo"}
+  ]
+}
