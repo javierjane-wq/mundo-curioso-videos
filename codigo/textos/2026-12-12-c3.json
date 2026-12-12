@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.4, "lineas": ["Tu *corazón*", "hace *PUM-PUM*…"],
+     "voz": "Tu corazón hace pum-pum."},
+    {"inicio": 2.4, "fin": 4.8, "lineas": ["¿Y sabes qué", "hace ese *ruido*?"],
+     "voz": "¿Y sabes qué hace ese ruido?"},
+    {"inicio": 4.8, "fin": 7.0, "lineas": ["Dentro tiene", "*puertecitas*", "que se cierran…"],
+     "voz": "Dentro tiene puertecitas que se cierran…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*VÁLVULAS*"], "estilo": "grande",
+     "voz": "¡Sus válvulas!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Al *cerrarse*", "suenan: ¡pum-pum!"], "posicion": "debajo"}
+  ]
+}
