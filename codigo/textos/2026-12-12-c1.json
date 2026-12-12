@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["El primer cepillo", "de *dientes*", "con cerdas…"],
+     "voz": "El primer cepillo de dientes con cerdas…"},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["…nació en *CHINA*", "hace más de", "500 años"],
+     "voz": "nació en China hace más de quinientos años."},
+    {"inicio": 5.0, "fin": 7.2, "lineas": ["Mango de *bambú*…", "¿y las cerdas?"],
+     "voz": "Mango de bambú… ¿y las cerdas?"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡CERDO!*"], "estilo": "grande",
+     "voz": "¡De cerdo!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Pelos duros del", "*cuello* de un cerdo"], "posicion": "debajo"}
+  ]
+}
