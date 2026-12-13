@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.2, "lineas": ["Vas en *coche*", "y hay tormenta…"], "voz": "Vas en coche y hay tormenta."},
+    {"inicio": 2.2, "fin": 4.3, "lineas": ["¿Y si te cae", "un *RAYO* encima?"], "voz": "¿Y si te cae un rayo?"},
+    {"inicio": 4.3, "fin": 6.4, "lineas": ["Las ruedas de goma", "*NO* te salvan…"], "voz": "Las ruedas no te salvan…"},
+    {"inicio": 6.4, "fin": 10.1, "lineas": ["*¡EL METAL!*"], "estilo": "grande", "voz": "¡Te salva el metal!"},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["La descarga va por", "la *chapa* al suelo"], "posicion": "debajo"}
+  ]
+}
