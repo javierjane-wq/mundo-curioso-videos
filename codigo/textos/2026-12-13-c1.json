@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.4, "lineas": ["Este *WAPITÍ* luce", "cuernas gigantes"], "voz": "Este wapití luce cuernas gigantes."},
+    {"inicio": 2.4, "fin": 4.6, "lineas": ["Al final del invierno", "¡se le *CAEN*!"], "voz": "Al final del invierno, ¡se le caen!"},
+    {"inicio": 4.6, "fin": 6.6, "lineas": ["En primavera", "le *crecen* otras…"], "voz": "En primavera le crecen otras."},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["*2,5 cm*"], "estilo": "grande", "voz": "¡Dos centímetros y medio!"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*al día*: el hueso", "que más rápido crece"], "posicion": "debajo"}
+  ]
+}
