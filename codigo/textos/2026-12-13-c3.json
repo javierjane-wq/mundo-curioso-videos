@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.0, "lineas": ["Este agujero de", "*Yellowstone*", "echa humo…"], "voz": "Este agujero echa vapor."},
+    {"inicio": 2.0, "fin": 4.2, "lineas": ["Abajo, el *volcán*", "calienta el agua"], "voz": "El volcán calienta su agua."},
+    {"inicio": 4.2, "fin": 6.4, "lineas": ["El vapor *empuja*", "y el agua sube…"], "voz": "El vapor empuja y sube hasta…"},
+    {"inicio": 6.4, "fin": 10.1, "lineas": ["*55 m*"], "estilo": "grande", "voz": "¡Cincuenta y cinco metros!"},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["Y lo repite cada", "*hora y media* o así"], "posicion": "debajo"}
+  ]
+}
