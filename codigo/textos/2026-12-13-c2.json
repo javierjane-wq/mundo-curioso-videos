@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Amanece en", "la *LUNA*"], "voz": "Amanece en la Luna."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["Sale el Sol y", "todo se *ilumina*"], "voz": "Sale el Sol y todo se ilumina."},
+    {"inicio": 4.8, "fin": 7.3,  "lineas": ["…pero el cielo", "no se pone *azul*"], "voz": "Pero el cielo no se vuelve azul."},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*NEGRO*"], "estilo": "grande", "voz": "¡Sigue negro!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Sin aire, nada", "dispersa la luz"], "posicion": "debajo"}
+  ]
+}
