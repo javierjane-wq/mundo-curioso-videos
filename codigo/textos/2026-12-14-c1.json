@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.8,  "lineas": ["Año *1783*: el globo", "lleva pasajeros"], "voz": "En mil setecientos ochenta y tres, este globo llevó pasajeros."},
+    {"inicio": 2.8, "fin": 4.8,  "lineas": ["Despega ante", "el *rey* de Francia"], "voz": "Ante el rey de Francia."},
+    {"inicio": 4.8, "fin": 7.1,  "lineas": ["Pero no eran", "*personas*…"], "voz": "Pero no eran personas…"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["*¡ANIMALES!*"], "estilo": "grande", "voz": "¡Eran animales!"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["Una *oveja*, un *pato*", "y un *gallo*"], "posicion": "debajo"}
+  ]
+}
