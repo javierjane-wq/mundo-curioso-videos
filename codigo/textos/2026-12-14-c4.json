@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["El árbol de Navidad", "*más alto*", "jamás cortado"], "voz": "El árbol de Navidad más alto jamás cortado."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Un abeto de *64,6 m*", "Seattle, 1950"], "voz": "¡Más de sesenta y cuatro metros!"},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["¿Y en la punta?", "¿Una *estrella*?"], "voz": "¿Y en la punta? ¿Una estrella?"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡LUCES ROJAS!*"], "estilo": "grande", "voz": "¡Luces rojas!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Para avisar", "a los *aviones*"], "posicion": "debajo"}
+  ]
+}
