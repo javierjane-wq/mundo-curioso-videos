@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este es el *ratón*", "de tu ordenador"], "voz": "Este es el ratón de tu ordenador."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["Hoy es de *plástico*", "y hace clic, clic…"], "voz": "Hoy es de plástico."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["Pero el *primero*,", "en los años 60…"], "voz": "Pero el primero, en los años sesenta…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡DE MADERA!*"], "estilo": "grande", "voz": "¡Era de madera!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Un bloque con", "*2 ruedas* de metal"], "posicion": "debajo"}
+  ]
+}
