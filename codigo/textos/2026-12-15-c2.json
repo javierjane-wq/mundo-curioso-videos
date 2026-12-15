@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Caramelos de *menta*", "en un refresco", "sin azúcar…"], "voz": "Echa caramelos de menta en un refresco sin azúcar."},
+    {"inicio": 2.5, "fin": 4.9,  "lineas": ["Parecen lisos,", "pero son *rugosos*"], "voz": "Parecen lisos, pero son rugosos."},
+    {"inicio": 4.9, "fin": 7.0,  "lineas": ["En cada huequito", "nacen *burbujas*…"], "voz": "En cada huequito nacen burbujas."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡GÉISER!*"], "estilo": "grande", "voz": "¡Géiser!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*Física*, no química:", "el gas sale de golpe"], "posicion": "debajo"}
+  ]
+}
