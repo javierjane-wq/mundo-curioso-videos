@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Este *camaleón*", "está tranquilo", "y verde"], "voz": "Este camaleón está verde y tranquilo."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Su piel tiene", "*cristales* diminutos"], "voz": "Su piel tiene cristales diminutos."},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["Si ve a un *rival*,", "los separa…"], "voz": "Si ve un rival, los separa…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡NARANJA!*"], "estilo": "grande", "voz": "¡Naranja!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Separados, reflejan", "*otro color*"], "posicion": "debajo"}
+  ]
+}
