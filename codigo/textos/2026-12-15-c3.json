@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Esta es *GANÍMEDES*,", "una luna de Júpiter"], "voz": "Esta es Ganímedes, una luna de Júpiter."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["Y este es *MERCURIO*,", "todo un planeta"], "voz": "Y este es Mercurio, un planeta."},
+    {"inicio": 5.0, "fin": 7.0,  "lineas": ["Pero si los pones", "*lado a lado*…"], "voz": "Pero si los pones lado a lado…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡MÁS GRANDE!*"], "estilo": "grande", "voz": "¡Gana la luna!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["La luna mide unos", "*5.260 km*: supera", "a Mercurio"], "posicion": "debajo"}
+  ]
+}
