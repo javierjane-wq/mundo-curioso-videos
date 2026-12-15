@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Esta es una", "*secuoya gigante*"], "voz": "Esta es una secuoya gigante."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["De repente llega", "un *incendio*…"], "voz": "Y de repente, llega un incendio."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["…pero el fuego", "*no la quema*"], "voz": "Pero el fuego no puede con ella."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*46 CM*"], "estilo": "grande", "voz": "¡Mira su corteza!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["llega a medir su", "corteza: la *aísla*"], "posicion": "debajo"}
+  ]
+}
