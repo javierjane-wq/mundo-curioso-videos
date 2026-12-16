@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["¿Hasta dónde llega", "un *ESTORNUDO*?"], "voz": "¿Hasta dónde llega un estornudo?"},
+    {"inicio": 2.4, "fin": 4.6,  "lineas": ["Parece que", "se queda *cerca*…"], "voz": "Parece que se queda cerca..."},
+    {"inicio": 4.6, "fin": 6.8,  "lineas": ["…pero el *MIT* lo", "grabó a cámara lenta"], "voz": "Pero el MIT lo grabó a cámara lenta."},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*8 METROS*"], "estilo": "grande", "voz": "¡Ocho metros!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["Hasta ahí vuela", "su nube de *gotitas*"], "posicion": "debajo"}
+  ]
+}
