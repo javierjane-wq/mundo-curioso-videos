@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["*1816*: un médico", "no oye bien el *corazón*"],
+     "voz": "Mil ochocientos dieciséis. Un médico no oye el corazón."},
+    {"inicio": 2.4, "fin": 4.6,  "lineas": ["Enrolla una", "*hoja de papel*…"],
+     "voz": "Enrolla un papel..."},
+    {"inicio": 4.6, "fin": 7.2,  "lineas": ["…y la apoya", "en el *pecho*"],
+     "voz": "y la apoya en el pecho."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡SE OYE!*"], "estilo": "grande",
+     "voz": "¡Se oye!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Así nació el primer", "*estetoscopio*"], "posicion": "debajo"}
+  ]
+}
