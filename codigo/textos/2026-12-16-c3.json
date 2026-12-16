@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["La *GRAN MURALLA*", "esconde un secreto…"], "voz": "La Gran Muralla china esconde un secreto."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["…que sale", "de la *cocina*"], "voz": "Uno que sale de la cocina."},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["La mezcla que pega", "sus *ladrillos* lleva…"], "voz": "La mezcla que pega sus ladrillos lleva..."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["¡ARROZ!"], "estilo": "grande", "voz": "¡Arroz!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Sopa de arroz", "*glutinoso* con cal"], "posicion": "debajo"}
+  ]
+}
