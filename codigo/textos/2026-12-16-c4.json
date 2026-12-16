@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Esta tortuga gigante", "se llama *JONATHAN*"], "voz": "Esta tortuga se llama Jonathan."},
+    {"inicio": 2.3, "fin": 4.5,  "lineas": ["Nació hacia *1832*", "y vive en Santa Elena"], "voz": "Nació hacia mil ochocientos treinta y dos."},
+    {"inicio": 4.5, "fin": 6.6,  "lineas": ["Y este mes", "ya ha *cumplido*…"], "voz": "Y ya ha cumplido..."},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["*194 AÑOS*"], "estilo": "grande", "voz": "¡Ciento noventa y cuatro!"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["El animal terrestre", "*vivo* más viejo"], "posicion": "debajo"}
+  ]
+}
