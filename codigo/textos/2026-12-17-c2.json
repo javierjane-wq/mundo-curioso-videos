@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Una botella de agua", "sale del *CONGELADOR*"], "voz": "Esta botella de agua sale del congelador."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["Está *bajo cero*…", "¡y sigue líquida!"], "voz": "Está bajo cero, ¡y sigue líquida!"},
+    {"inicio": 5.0, "fin": 7.0,  "lineas": ["…pero si le das", "un *golpecito*…"], "voz": "Pero si le das un golpecito…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡HIELO!*"], "estilo": "grande", "voz": "¡Se hiela!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Se llena de hielo", "en *segundos*"], "posicion": "debajo"}
+  ]
+}
