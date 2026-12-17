@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["El *NARVAL*,", "la ballena del Ártico"], "voz": "Este es el narval, una ballena del Ártico."},
+    {"inicio": 2.4, "fin": 4.6,  "lineas": ["Lleva un *cuerno*", "larguísimo…"], "voz": "¿Ves ese cuerno tan largo?"},
+    {"inicio": 4.6, "fin": 7.0,  "lineas": ["…pero no es", "un *cuerno*…"], "voz": "Pues no es un cuerno."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["¡UN DIENTE!"], "estilo": "grande", "voz": "¡Es un diente!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Le sale del labio", "y mide casi *3 m*"], "posicion": "debajo"}
+  ]
+}
