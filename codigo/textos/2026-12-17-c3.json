@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["*MERCURIO*:", "el más cerca del Sol"], "voz": "Mercurio, el planeta más cerca del Sol."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["De día arde", "a *430 °C*"], "voz": "De día arde a cuatrocientos treinta grados."},
+    {"inicio": 5.0, "fin": 7.3,  "lineas": ["…pero en cráteres", "*siempre en sombra*…"], "voz": "Pero en sus cráteres sin sol…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡HIELO!*"], "estilo": "grande", "voz": "¡Hay hielo!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Agua helada", "en su *polo norte*"], "posicion": "debajo"}
+  ]
+}
