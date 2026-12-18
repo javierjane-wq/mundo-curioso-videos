@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.8,  "lineas": ["En *1928* nació", "el *chicle de globo*"], "voz": "En mil novecientos veintiocho nació el chicle de globo."},
+    {"inicio": 2.8, "fin": 4.8,  "lineas": ["Pero le faltaba", "un *color*…"], "voz": "Pero le faltaba un color…"},
+    {"inicio": 4.8, "fin": 7.4,  "lineas": ["…y en la fábrica", "solo había *un bote*"], "voz": "y en la fábrica solo había un bote."},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡ROSA!*"], "estilo": "grande", "voz": "¡Rosa!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Por eso casi todos", "los chicles de globo", "son *rosas*"], "posicion": "debajo"}
+  ]
+}
