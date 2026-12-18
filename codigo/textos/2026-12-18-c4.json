@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.0,  "lineas": ["Una *galleta*", "de jengibre…"], "voz": "Mira esta galleta de jengibre."},
+    {"inicio": 2.0, "fin": 4.2,  "lineas": ["Normalmente cabe", "en tu *mano*"], "voz": "Suele caber en tu mano."},
+    {"inicio": 4.2, "fin": 6.6,  "lineas": ["Pero la más grande", "del *mundo* pesó…"], "voz": "Pero la más grande del mundo pesó…"},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["*651 KG*"], "estilo": "grande", "voz": "¡Más de seiscientos kilos!"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["Horneada entera", "en Noruega, 2009"], "posicion": "debajo"}
+  ]
+}
