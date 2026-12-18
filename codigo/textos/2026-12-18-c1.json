@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["Un *caballero*", "con armadura", "completa"], "voz": "Un caballero con armadura completa."},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["¿Pesaba tanto que", "*no podía moverse*?"], "voz": "¿Pesaba tanto que no podía moverse?"},
+    {"inicio": 5.0, "fin": 6.9, "lineas": ["Pues no: pesaba", "*solo…*"], "voz": "Pues no: pesaba solo…"},
+    {"inicio": 6.9, "fin": 10.1, "lineas": ["*20-25 KG*"], "estilo": "grande", "voz": "¡Veintipico kilos!"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["Podía correr y subir", "al caballo *sin ayuda*"], "posicion": "debajo"}
+  ]
+}
