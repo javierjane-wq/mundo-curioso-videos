@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Esto es *TITÁN*,", "luna de Saturno"], "voz": "Esto es Titán, luna de Saturno."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["Allí pesas", "*7 veces menos*"], "voz": "Allí pesas siete veces menos."},
+    {"inicio": 4.9, "fin": 7.3,  "lineas": ["y su aire es", "mucho *más espeso*…"], "voz": "Y su aire es más espeso…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡VOLARÍAS!*"], "estilo": "grande", "voz": "¡Volarías!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Con alas en los", "brazos, *aleteando*"], "posicion": "debajo"}
+  ]
+}
