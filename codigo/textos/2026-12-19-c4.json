@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.2,  "lineas": ["Bahía *Lituya*,", "Alaska, 1958"], "voz": "Alaska, mil novecientos cincuenta y ocho."},
+    {"inicio": 2.2, "fin": 4.3,  "lineas": ["Un *terremoto*", "sacude la bahía"], "voz": "Un terremoto sacude la bahía."},
+    {"inicio": 4.3, "fin": 6.6,  "lineas": ["Un trozo de montaña", "*cae al agua*…"], "voz": "Un trozo de montaña cae al agua…"},
+    {"inicio": 6.6, "fin": 10.1, "lineas": ["*¡524 m!*"], "estilo": "grande", "voz": "¡Más de quinientos metros!"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["Subió por la ladera:", "*récord mundial*"], "posicion": "debajo"}
+  ]
+}
