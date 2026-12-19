@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Esta *cerilla*", "quiere encenderse"], "voz": "Esta cerilla quiere encenderse."},
+    {"inicio": 2.3, "fin": 4.7,  "lineas": ["La frota en un", "*ladrillo*… ¡nada!"], "voz": "La frota en un ladrillo… y nada."},
+    {"inicio": 4.7, "fin": 7.3,  "lineas": ["Pero su *caja*", "esconde el secreto…"], "voz": "Pero su caja tiene fósforo rojo…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡FUEGO!*"], "estilo": "grande", "voz": "¡Fuego!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["El fósforo rojo va", "en el *raspador*,", "no en la cerilla"], "posicion": "debajo"}
+  ]
+}
