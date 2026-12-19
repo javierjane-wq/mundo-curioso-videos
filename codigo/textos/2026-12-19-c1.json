@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Cangrejo *ermitaño*", "con la casa pequeña"], "voz": "Este cangrejo ya no cabe en su concha."},
+    {"inicio": 2.3, "fin": 4.6,  "lineas": ["Llega una concha", "*demasiado grande*"], "voz": "Llega una concha gigante."},
+    {"inicio": 4.6, "fin": 7.2,  "lineas": ["Y hacen *COLA*", "de mayor a menor…"], "voz": "Y hacen cola, de mayor a menor…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡EN CADENA!*"], "estilo": "grande", "voz": "¡En cadena!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Cada uno se muda", "a la del de delante"], "posicion": "debajo"}
+  ]
+}
