@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.4, "lineas": ["Cada *célula* tuya", "guarda un hilo: *ADN*"], "voz": "Cada célula de tu cuerpo guarda ADN."},
+    {"inicio": 2.4, "fin": 4.8, "lineas": ["Va *superenrollado*", "dentro del núcleo"], "voz": "Va superenrollado en el núcleo."},
+    {"inicio": 4.8, "fin": 7.2, "lineas": ["Si lo *estiraras*", "del todo…"], "voz": "Si lo estiraras del todo…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*2 METROS*"], "estilo": "grande", "voz": "¡Dos metros!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["¡Más alto que", "*una persona*!"], "posicion": "debajo"}
+  ]
+}
