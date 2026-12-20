@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.2,  "lineas": ["¿Cuelgas un calcetín", "en *Navidad*?"],
+     "voz": "¿Cuelgas un calcetín en Navidad?"},
+    {"inicio": 2.2, "fin": 4.3,  "lineas": ["Suelen colgar", "de la *chimenea*…"],
+     "voz": "Suelen colgar de la chimenea."},
+    {"inicio": 4.3, "fin": 6.5,  "lineas": ["…pero en *Italia*", "hicieron uno *gigante*"],
+     "voz": "Pero en Italia hicieron uno gigante."},
+    {"inicio": 6.5, "fin": 10.1, "lineas": ["*51 METROS*"], "estilo": "grande",
+     "voz": "¡Cincuenta y un metros!"},
+    {"inicio": 6.7, "fin": 10.1, "lineas": ["Más largo que una", "piscina olímpica"], "posicion": "debajo"}
+  ]
+}
