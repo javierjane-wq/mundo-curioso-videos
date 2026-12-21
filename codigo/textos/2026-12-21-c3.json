@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.1,  "lineas": ["¿Un beso bajo", "el *MUÉRDAGO*?"],
+     "voz": "¿Un beso bajo el muérdago?"},
+    {"inicio": 2.1, "fin": 4.2,  "lineas": ["El zorzal se traga", "enteras sus *BAYAS*"],
+     "voz": "El zorzal se traga sus bayas."},
+    {"inicio": 4.2, "fin": 6.45, "lineas": ["¿Y cómo llega la", "*semilla* a otra rama?"],
+     "voz": "¿Y cómo llega la semilla a otra rama?"},
+    {"inicio": 6.45, "fin": 10.1, "lineas": ["*¡EN SU CACA!*"], "estilo": "grande",
+     "voz": "¡En su caca!"},
+    {"inicio": 6.65, "fin": 10.1, "lineas": ["Se pega a la rama", "y brota *otro* más"], "posicion": "debajo"}
+  ]
+}
