@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["En el norte empieza", "el *INVIERNO*"],
+     "voz": "En el norte empieza el invierno."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["¿Estamos más *LEJOS*", "del Sol?"],
+     "voz": "¿Estamos más lejos del Sol?"},
+    {"inicio": 4.8, "fin": 7.2,  "lineas": ["¡No! Es que la Tierra", "está *INCLINADA*"],
+     "voz": "¡No! Es que la Tierra está inclinada."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡MÁS CERCA!*"], "estilo": "grande",
+     "voz": "¡Más cerca!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["5 millones de km", "menos que en *julio*"], "posicion": "debajo"}
+  ]
+}
