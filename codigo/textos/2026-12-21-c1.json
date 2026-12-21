@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Los ojos del *RENO*", "guardan un secreto"],
+     "voz": "Los ojos del reno guardan un secreto."},
+    {"inicio": 2.5, "fin": 4.9,  "lineas": ["En verano, por dentro", "brillan *DORADOS*…"],
+     "voz": "En verano, por dentro, brillan dorados."},
+    {"inicio": 4.9, "fin": 7.2,  "lineas": ["…pero cuando llega", "el oscuro *INVIERNO*…"],
+     "voz": "Pero cuando llega el invierno…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡AZULES!*"], "estilo": "grande",
+     "voz": "¡Son azules!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Así captan más luz", "en la oscuridad"], "posicion": "debajo"}
+  ]
+}
