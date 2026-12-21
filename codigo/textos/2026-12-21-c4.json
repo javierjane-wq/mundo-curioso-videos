@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.3, "lineas": ["¿Quién te despertaba", "*sin despertador*?"], "voz": "¿Quién te despertaba sin despertador?"},
+    {"inicio": 2.3, "fin": 4.7, "lineas": ["En Londres, una", "*despertadora humana*"], "voz": "En Londres, una despertadora humana."},
+    {"inicio": 4.7, "fin": 6.8, "lineas": ["Soplaba por un tubo", "y a tu *ventana*…"], "voz": "Soplaba un tubo, y a tu ventana…"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*¡GUISANTES!*"], "estilo": "grande", "voz": "¡Guisantes secos!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["Así despertaba a los", "*obreros* hacia 1930"], "posicion": "debajo"}
+  ]
+}
