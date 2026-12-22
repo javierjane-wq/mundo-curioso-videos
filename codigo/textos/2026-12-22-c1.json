@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Tira una *MANZANA*", "al agua…"], "voz": "Tira una manzana al agua…"},
+    {"inicio": 2.5, "fin": 4.8,  "lineas": ["…no se hunde:", "*FLOTA* como un barco"], "voz": "no se hunde: flota como un barquito."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["¿Su secreto?", "Lleva algo *dentro*…"], "voz": "¿Su secreto? Lleva algo dentro."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*25 % AIRE*"], "estilo": "grande", "voz": "¡Un cuarto, aire!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Por eso es menos", "*densa* que el agua"], "posicion": "debajo"}
+  ]
+}
