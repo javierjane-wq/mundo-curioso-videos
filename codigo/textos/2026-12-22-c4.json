@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Tu cuerpo parece", "muy *sólido*…"], "voz": "Tu cuerpo parece sólido."},
+    {"inicio": 2.3, "fin": 4.6,  "lineas": ["…pero por dentro", "esconde *AGUA*"], "voz": "Pero esconde agua."},
+    {"inicio": 4.6, "fin": 6.8,  "lineas": ["¡Más de la *mitad*", "de lo que pesas!"], "voz": "Más de la mitad de tu peso."},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*42 LITROS*"], "estilo": "grande", "voz": "¡Cuarenta y dos litros!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["en un hombre", "de 70 kg (*60 %*)"], "posicion": "debajo"}
+  ]
+}
