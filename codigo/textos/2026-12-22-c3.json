@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["¿Quién inventó", "el *IMPERDIBLE*?"], "voz": "¿Quién inventó el imperdible?"},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["1849: Walter Hunt", "debía *15 dólares*"], "voz": "Walter Hunt debía quince dólares."},
+    {"inicio": 4.9, "fin": 7.3,  "lineas": ["Cogió un alambre", "y lo *retorció*…"], "voz": "Cogió un alambre y lo retorció."},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["*¡3 HORAS!*"], "estilo": "grande", "voz": "¡Tres horas!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Eso tardó en crear", "el *imperdible*"], "posicion": "debajo"}
+  ]
+}
