@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Hace siglos,", "en *RUSIA*…"],
+     "voz": "Hace siglos, en Rusia, en pleno invierno…"},
+    {"inicio": 2.3, "fin": 4.6,  "lineas": ["bajaban en trineo", "por *rampas de hielo*"],
+     "voz": "bajaban en trineo por rampas de hielo"},
+    {"inicio": 4.6, "fin": 6.8,  "lineas": ["¡de hasta", "*21 metros* de alto!"],
+     "voz": "¡de hasta veintiún metros de alto!"},
+    {"inicio": 6.8, "fin": 10.1, "lineas": ["*¡RUSAS!*"], "estilo": "grande",
+     "voz": "¡Montañas rusas!"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["Por eso se llaman", "*montañas rusas*"], "posicion": "debajo"}
+  ]
+}
