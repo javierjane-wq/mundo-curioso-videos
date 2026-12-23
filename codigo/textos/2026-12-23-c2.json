@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.7,  "lineas": ["El *Sol* es 400 veces", "más ancho que la *Luna*"],
+     "voz": "El Sol es cuatrocientas veces más ancho que la Luna."},
+    {"inicio": 2.7, "fin": 5.0,  "lineas": ["…pero también está", "*400 veces* más lejos"],
+     "voz": "Pero está cuatrocientas veces más lejos."},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["Por eso, cuando", "la Luna *pasa delante*…"],
+     "voz": "Y cuando pasa delante…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡ENCAJA!*"], "estilo": "grande",
+     "voz": "¡Encaja!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Desde aquí se ven", "*del mismo tamaño*"], "posicion": "debajo"}
+  ]
+}
