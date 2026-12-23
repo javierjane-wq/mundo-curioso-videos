@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["La *flor de Pascua*", "reina en Navidad"],
+     "voz": "La flor de Pascua, la planta navideña."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["Parece tener", "*pétalos rojos*…"],
+     "voz": "Parece que tiene pétalos rojos…"},
+    {"inicio": 4.8, "fin": 6.9,  "lineas": ["…pero en realidad", "son *HOJAS*"],
+     "voz": "¡pero son hojas!"},
+    {"inicio": 6.9, "fin": 10.1, "lineas": ["*¡DIMINUTA!*"], "estilo": "grande",
+     "voz": "¡Es diminuta!"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["La flor de verdad", "es lo *amarillo*", "del centro"], "posicion": "debajo"}
+  ]
+}
