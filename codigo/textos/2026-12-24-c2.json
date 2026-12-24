@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.6,  "lineas": ["Londres, *1843*:", "cartas y más *cartas*"],
+     "voz": "Londres, mil ochocientos cuarenta y tres."},
+    {"inicio": 2.6, "fin": 5.0,  "lineas": ["Henry Cole no da", "abasto a *contestar*"],
+     "voz": "Henry Cole no da abasto."},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["…así que encarga", "una tarjeta *impresa*"],
+     "voz": "Y encarga una tarjeta impresa."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*1.000*"], "estilo": "grande",
+     "voz": "¡Mil copias!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["La primera *postal*", "de *Navidad*"], "posicion": "debajo"}
+  ]
+}
