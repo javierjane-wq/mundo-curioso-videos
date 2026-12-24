@@ -1,0 +1,50 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {
+      "inicio": 0,
+      "fin": 2.3,
+      "lineas": [
+        "En 1922, un granjero",
+        "levanta un *CERDO*…"
+      ],
+      "voz": "Un granjero levanta un cerdo…"
+    },
+    {
+      "inicio": 2.3,
+      "fin": 4.4,
+      "lineas": [
+        "…y de repente",
+        "le entra *HIPO*"
+      ],
+      "voz": "¡y le entra hipo!"
+    },
+    {
+      "inicio": 4.4,
+      "fin": 6.6,
+      "lineas": [
+        "Pasan los años…",
+        "y *NO PARA*"
+      ],
+      "voz": "Pasan los años… y no para."
+    },
+    {
+      "inicio": 6.6,
+      "fin": 10.1,
+      "lineas": [
+        "*68 AÑOS*"
+      ],
+      "estilo": "grande",
+      "voz": "¡Sesenta y ocho años!"
+    },
+    {
+      "inicio": 6.8,
+      "fin": 10.1,
+      "lineas": [
+        "El *hipo* más largo",
+        "de la historia"
+      ],
+      "posicion": "debajo"
+    }
+  ]
+}
