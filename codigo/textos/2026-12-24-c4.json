@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["¡Ay! Te das", "en el *CODO*…"], "voz": "¿Te has dado en el codo?"},
+    {"inicio": 2.3, "fin": 4.9,  "lineas": ["…y da *CALAMBRE*", "hasta el meñique"], "voz": "Da calambre hasta el meñique."},
+    {"inicio": 4.9, "fin": 7.0,  "lineas": ["Pero no golpeas", "un *HUESO*…"], "voz": "Pero no golpeas un hueso…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*UN NERVIO*"], "estilo": "grande", "voz": "¡Es un nervio!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Pasa justo debajo", "de la piel del codo"], "posicion": "debajo"}
+  ]
+}

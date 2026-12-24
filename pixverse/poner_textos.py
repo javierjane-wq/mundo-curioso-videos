@@ -208,8 +208,11 @@ def grabar(video, textos_json, salida, cierre=False, voz=False):
     con_logo = os.path.exists(LOGO)
     open(ass, "w", encoding="utf-8").write(construir_ass(textos, d, con_logo, cierre))
     tmp = salida[:-4] + ".tmp.mp4"
-    base_vf = (f"scale=1080:1920:flags=lanczos,ass={ass},"
-               f"drawbox=x=0:y=ih-15:w=iw*t/{d:.2f}:h=15:color=0xFFE100@1:t=fill")
+    # Barra de progreso: franja amarilla que entra desde la izquierda (overlay con x por fotograma; así funciona
+    # en cualquier versión de ffmpeg, porque en algunas drawbox no admite el tiempo en "w").
+    base_vf = (f"scale=1080:1920:flags=lanczos,ass={ass}[pt];"
+               f"color=c=0xFFE100:s=1080x15:r=30[barra];"
+               f"[pt][barra]overlay=x='-w+w*t/{d:.2f}':y=H-15:shortest=1")
     if con_logo:
         # Logo arriba a la izquierda (zona que no tapan los botones de Shorts)
         entradas = ["-i", video, "-loop", "1", "-i", LOGO]
