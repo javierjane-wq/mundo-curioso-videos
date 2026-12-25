@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este *pájaro*", "*carpintero*…"], "voz": "Mira este pájaro carpintero."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["…golpea el tronco", "con su *pico*"], "voz": "Golpea el tronco para buscar bichos."},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["…y cada vez", "*MÁS RÁPIDO*…"], "voz": "Y cada vez más rápido…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*20 GOLPES*"], "estilo": "grande", "voz": "¡Veinte por segundo!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["en *un segundo*", "¡hasta 12.000 al día!"], "posicion": "debajo"}
+  ]
+}
