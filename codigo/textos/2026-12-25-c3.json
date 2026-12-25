@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Nochebuena", "de *1968*…"], "voz": "Nochebuena de mil novecientos sesenta y ocho."},
+    {"inicio": 2.4, "fin": 4.7,  "lineas": ["3 astronautas", "rodean la *LUNA*"], "voz": "Tres astronautas rodean la Luna…"},
+    {"inicio": 4.7, "fin": 6.9,  "lineas": ["…y de pronto,", "algo *asoma*…"], "voz": "y de pronto, algo asoma."},
+    {"inicio": 6.9, "fin": 10.1, "lineas": ["*¡LA TIERRA!*"], "estilo": "grande", "voz": "¡La Tierra!"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["Primera foto de", "la *Tierra saliendo*"], "posicion": "debajo"}
+  ]
+}
