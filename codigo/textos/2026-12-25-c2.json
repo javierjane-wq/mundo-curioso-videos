@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este *ROBLE*", "tiene un secreto"], "voz": "Este roble esconde un secreto."},
+    {"inicio": 2.4, "fin": 4.6,  "lineas": ["Bebe agua", "por las *RAÍCES*…"], "voz": "Bebe agua por las raíces…"},
+    {"inicio": 4.6, "fin": 6.9,  "lineas": ["…y la *SUDA*", "por sus hojas"], "voz": "y la suda por sus hojas."},
+    {"inicio": 6.9, "fin": 10.1, "lineas": ["*150.000 L*"], "estilo": "grande", "voz": "¡Ciento cincuenta mil!"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["de agua *al año*,", "¡en forma de vapor!"], "posicion": "debajo"}
+  ]
+}
