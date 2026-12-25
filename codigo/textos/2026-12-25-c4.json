@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Zumo de *LOMBARDA*", "¡morado intenso!"],
+     "voz": "Esto es zumo de lombarda, la col morada."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["Le echamos unas", "gotas de *LIMÓN*…"],
+     "voz": "Le echamos unas gotas de limón…"},
+    {"inicio": 4.9, "fin": 7.0,  "lineas": ["…y el color", "*empieza a cambiar*…"],
+     "voz": "y el color empieza a cambiar…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡ROSA!*"], "estilo": "grande",
+     "voz": "¡Se vuelve rosa!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["Su pigmento", "detecta los *ácidos*"], "posicion": "debajo"}
+  ]
+}
