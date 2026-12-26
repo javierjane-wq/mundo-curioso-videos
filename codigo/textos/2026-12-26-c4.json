@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["En *1817* nació", "la primera *bici*"], "voz": "En mil ochocientos diecisiete nació la primera bici."},
+    {"inicio": 2.5,  "fin": 5.0,  "lineas": ["De *madera*", "y con dos ruedas…"], "voz": "Era de madera, con dos ruedas…"},
+    {"inicio": 5.0,  "fin": 6.8,  "lineas": ["…pero le faltaba", "*algo*…"], "voz": "pero le faltaba algo."},
+    {"inicio": 6.8,  "fin": 10.1, "lineas": ["*¡SIN PEDALES!*"], "estilo": "grande", "voz": "¡Sin pedales!"},
+    {"inicio": 7.1,  "fin": 10.1, "lineas": ["Se empujaba", "con *los pies*"], "posicion": "debajo"}
+  ]
+}
