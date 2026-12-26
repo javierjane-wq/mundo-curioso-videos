@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.4,  "lineas": ["Sales de un sitio", "*oscuro*…"], "voz": "Sales de un túnel oscuro…"},
+    {"inicio": 2.4,  "fin": 5.0,  "lineas": ["…y el *sol* te da", "de golpe en los ojos"], "voz": "y el sol te deslumbra."},
+    {"inicio": 5.0,  "fin": 7.45,  "lineas": ["A *1 de cada 4*", "les pica la nariz…"], "voz": "A una de cada cuatro les pica la nariz…"},
+    {"inicio": 7.45, "fin": 10.1, "lineas": ["*¡ACHÍS!*"], "estilo": "grande", "voz": "¡Achís!"},
+    {"inicio": 7.8,  "fin": 10.1, "lineas": ["Es el reflejo", "*fótico* del estornudo"], "posicion": "debajo"}
+  ]
+}
