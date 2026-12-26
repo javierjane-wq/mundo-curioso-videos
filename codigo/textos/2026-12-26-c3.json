@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.3,  "lineas": ["La *muñeca de nieve*", "más alta del mundo"], "voz": "La muñeca de nieve más alta del mundo."},
+    {"inicio": 2.3,  "fin": 4.4,  "lineas": ["En Maine (EE. UU.)", "tardaron *un mes*"], "voz": "Tardaron un mes en hacerla."},
+    {"inicio": 4.4,  "fin": 6.5,  "lineas": ["Sus brazos eran", "dos *abetos*…"], "voz": "Sus brazos, dos abetos…"},
+    {"inicio": 6.5,  "fin": 10.1, "lineas": ["*37 METROS*"], "estilo": "grande", "voz": "¡Treinta y siete metros!"},
+    {"inicio": 6.8,  "fin": 10.1, "lineas": ["Como un edificio", "de *11 pisos*"], "posicion": "debajo"}
+  ]
+}
