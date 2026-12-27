@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["En la *Torre*", "*de Londres*", "viven *cuervos*"],
+     "voz": "En la Torre de Londres viven cuervos."},
+    {"inicio": 2.5, "fin": 5.0,  "lineas": ["Y tienen su propio", "*guardián*"],
+     "voz": "Y tienen su propio guardián."},
+    {"inicio": 5.0, "fin": 7.4,  "lineas": ["Dice la leyenda:", "si se van, *caerá*", "el reino…"],
+     "voz": "Si se van, caerá el reino."},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*6 CUERVOS*"], "estilo": "grande",
+     "voz": "¡Seis!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Siempre debe haber", "*al menos seis*"], "posicion": "debajo"}
+  ]
+}
