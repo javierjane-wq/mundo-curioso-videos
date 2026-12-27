@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["En *MARTE* soplan", "tormentas de *polvo*"],
+     "voz": "En Marte soplan tormentas de polvo."},
+    {"inicio": 2.4, "fin": 4.7,  "lineas": ["Casi siempre", "son *pequeñas*…"],
+     "voz": "Casi siempre son pequeñas…"},
+    {"inicio": 4.7, "fin": 7.2,  "lineas": ["…pero a veces", "crecen y *CRECEN*…"],
+     "voz": "pero a veces crecen, y crecen…"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡TODO MARTE!*"], "estilo": "grande",
+     "voz": "¡Todo Marte!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["En 2018 lo tapó", "*durante semanas*"], "posicion": "debajo"}
+  ]
+}
