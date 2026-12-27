@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["De noche, en", "algunas *PLAYAS*…"],
+     "voz": "De noche, en algunas playas, pasa algo increíble."},
+    {"inicio": 2.5, "fin": 4.9,  "lineas": ["el agua está llena", "de *algas diminutas*"],
+     "voz": "El agua está llena de algas diminutas."},
+    {"inicio": 4.9, "fin": 7.3,  "lineas": ["…y cuando", "una ola *rompe*…"],
+     "voz": "Y cuando una ola rompe…"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["¡BRILLA!"], "estilo": "grande",
+     "voz": "¡Brilla!"},
+    {"inicio": 7.5, "fin": 10.1, "lineas": ["Dan *luz azul*", "al agitarse el agua"], "posicion": "debajo"}
+  ]
+}
