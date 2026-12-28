@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["A Josephine le", "rompían sus *platos*", "al fregarlos…"],
+     "voz": "A Josephine le rompían los platos al fregar."},
+    {"inicio": 2.4, "fin": 5.0,  "lineas": ["Así que inventó", "una *máquina*"],
+     "voz": "Así que inventó una máquina."},
+    {"inicio": 5.0, "fin": 7.2,  "lineas": ["Agua *caliente*", "con jabón", "a *presión*"],
+     "voz": "Agua caliente y jabón a presión."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*LAVAVAJILLAS*"], "estilo": "grande",
+     "voz": "¡Lavavajillas!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Lo patentó un", "*28 de diciembre*", "de *1886*"], "posicion": "debajo"}
+  ]
+}
