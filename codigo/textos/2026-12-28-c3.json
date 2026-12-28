@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este *diente*", "*de leche*", "se mueve…"],
+     "voz": "Este diente de leche se mueve."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["Debajo, en el hueso,", "*se esconde otro*"],
+     "voz": "Debajo se esconde otro diente."},
+    {"inicio": 4.9, "fin": 7.2,  "lineas": ["Empuja y le va", "*borrando la raíz*…"],
+     "voz": "Empuja y le va borrando la raíz."},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["*¡SIN RAÍZ!*"], "estilo": "grande",
+     "voz": "¡Cae sin raíz!"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["Su raíz se deshace", "y sale el *nuevo*"], "posicion": "debajo"}
+  ]
+}
