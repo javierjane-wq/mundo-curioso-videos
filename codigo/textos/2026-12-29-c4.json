@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Una *NARANJA*", "contra un globo"], "voz": "Una naranja contra un globo."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["Dobla un trozo", "de su *piel*…"], "voz": "Dobla un trozo de su piel…"},
+    {"inicio": 4.8, "fin": 7.4,  "lineas": ["…y suelta unas", "*gotitas* de aceite"], "voz": "y suelta gotitas de aceite."},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡PUM!*"], "estilo": "grande", "voz": "¡Pum!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Su limoneno", "*disuelve* la goma"], "posicion": "debajo"}
+  ]
+}
