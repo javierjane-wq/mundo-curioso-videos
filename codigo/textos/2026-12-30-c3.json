@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.3,  "lineas": ["Taiwán, 2017:", "sale un *arcoíris*"], "voz": "En Taiwán, en dos mil diecisiete, salió un arcoíris."},
+    {"inicio": 2.3, "fin": 4.6,  "lineas": ["Aparece a las", "*7 de la mañana*…"], "voz": "Apareció a las siete de la mañana…"},
+    {"inicio": 4.6, "fin": 6.9,  "lineas": ["…y sigue ahí", "*por la tarde*"], "voz": "y seguía ahí por la tarde."},
+    {"inicio": 6.9, "fin": 10.1, "lineas": ["*8 h 58 min*"], "estilo": "grande", "voz": "¡Casi nueve horas!"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["El arcoíris más", "largo registrado"], "posicion": "debajo"}
+  ]
+}
