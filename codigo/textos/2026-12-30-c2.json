@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Este monje ya", "*no ve* las letras"], "voz": "Este monje ya no ve las letras."},
+    {"inicio": 2.4, "fin": 4.9,  "lineas": ["Italia, hacia", "el año *1290*"], "voz": "Italia, hacia mil doscientos noventa."},
+    {"inicio": 4.9, "fin": 7.4,  "lineas": ["…y alguien", "inventa *esto*"], "voz": "Y alguien inventa esto…"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡GAFAS!*"], "estilo": "grande", "voz": "¡Gafas!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["Tienen más de", "*700 años*"], "posicion": "debajo"}
+  ]
+}
