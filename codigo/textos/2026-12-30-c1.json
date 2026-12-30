@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["Un vaso *LLENO*", "tapado con una carta"], "voz": "Llena un vaso de agua y tápalo con una carta."},
+    {"inicio": 2.5, "fin": 4.8,  "lineas": ["Ahora, ¡dale", "la *VUELTA*!"], "voz": "Ahora, dale la vuelta."},
+    {"inicio": 4.8, "fin": 7.4,  "lineas": ["¿Se caerá", "toda el *agua*?"], "voz": "¿Se caerá toda el agua?"},
+    {"inicio": 7.4, "fin": 10.1, "lineas": ["*¡NO CAE!*"], "estilo": "grande", "voz": "¡Pues no!"},
+    {"inicio": 7.6, "fin": 10.1, "lineas": ["El *aire* empuja", "la carta hacia arriba:", "*1 kg por cm²*"], "posicion": "debajo"}
+  ]
+}
