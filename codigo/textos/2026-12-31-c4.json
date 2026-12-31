@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["Nochevieja de *1907*", "en Nueva York…"], "voz": "Nochevieja de mil novecientos siete, en Nueva York."},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["Suben una bola de", "*hierro y madera*"], "voz": "Suben una bola de hierro y madera."},
+    {"inicio": 5.0, "fin": 7.1, "lineas": ["A medianoche,", "empieza a *bajar*…"], "voz": "A medianoche, baja…"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["*100*"], "estilo": "grande", "voz": "¡Cien bombillas!"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["bombillas: la primera", "bola de *Times Square*"], "posicion": "debajo"}
+  ]
+}
