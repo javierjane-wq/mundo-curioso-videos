@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["¿De qué color", "es el *SOL*?"], "voz": "¿De qué color es el Sol?"},
+    {"inicio": 2.5, "fin": 4.9,  "lineas": ["Desde la Tierra", "lo vemos *AMARILLO*"], "voz": "Desde la Tierra lo vemos amarillo."},
+    {"inicio": 4.9, "fin": 7.0,  "lineas": ["…pero desde", "el *ESPACIO*…"], "voz": "Pero mira desde el espacio…"},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*BLANCO*"], "estilo": "grande", "voz": "¡Es blanco!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["El aire de la Tierra", "dispersa su *luz azul*"], "posicion": "debajo"}
+  ]
+}
