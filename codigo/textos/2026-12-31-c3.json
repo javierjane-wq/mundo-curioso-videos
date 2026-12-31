@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.5,  "lineas": ["1943: un *MAIZAL*", "en México"], "voz": "En un maizal de México…"},
+    {"inicio": 2.5, "fin": 4.8,  "lineas": ["…y el suelo", "empieza a echar *HUMO*"], "voz": "el suelo empieza a echar humo."},
+    {"inicio": 4.8, "fin": 7.05,  "lineas": ["¡Nace un *VOLCÁN*", "que crece y crece!"], "voz": "¡Nace un volcán que crece!"},
+    {"inicio": 7.05, "fin": 10.1, "lineas": ["*50 METROS*"], "estilo": "grande", "voz": "¡Cincuenta metros!"},
+    {"inicio": 7.35, "fin": 10.1, "lineas": ["en *un solo día*:", "el volcán Parícutin"], "posicion": "debajo"}
+  ]
+}
