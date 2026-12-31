@@ -1,0 +1,14 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,   "fin": 2.4,  "lineas": ["Esta *lagartija*", "toma el sol…"],
+     "voz": "Esta lagartija toma el sol tan tranquila."},
+    {"inicio": 2.4, "fin": 4.8,  "lineas": ["¡Una garza la pilla", "por la *COLA*!"],
+     "voz": "¡Y una garza la pilla por la cola!"},
+    {"inicio": 4.8, "fin": 7.0,  "lineas": ["Parece su fin…", "*pero no*"],
+     "voz": "Parece su fin… pero no."},
+    {"inicio": 7.0, "fin": 10.1, "lineas": ["*¡LA SUELTA!*"], "estilo": "grande",
+     "voz": "¡La suelta!"},
+    {"inicio": 7.2, "fin": 10.1, "lineas": ["La cola *se retuerce*", "y le *vuelve a crecer*"], "posicion": "debajo"}
+  ]
+}
