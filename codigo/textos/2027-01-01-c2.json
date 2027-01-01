@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.5, "lineas": ["Maine, año *1873*:", "¡orejas heladas!"], "voz": "¡A este chico se le hielan las orejas!"},
+    {"inicio": 2.5, "fin": 5.0, "lineas": ["Dobla un *alambre*", "y su abuela cose", "unas almohadillas"], "voz": "Dobla un alambre y su abuela cose almohadillas."},
+    {"inicio": 5.0, "fin": 7.5, "lineas": ["Sus *orejeras*…", "¿cuántos años", "tenía?"], "voz": "¿Qué edad tenía?"},
+    {"inicio": 7.45, "fin": 10.1, "lineas": ["*15 AÑOS*"], "estilo": "grande", "voz": "¡Quince!"},
+    {"inicio": 7.7, "fin": 10.1, "lineas": ["Las *patentó* en 1877", "¡y triunfaron!"], "posicion": "debajo"}
+  ]
+}
