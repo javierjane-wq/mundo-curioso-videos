@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0, "fin": 2.4, "lineas": ["Tiras de una", "*ZANAHORIA*…"], "voz": "Tiras de una zanahoria del huerto…"},
+    {"inicio": 2.4, "fin": 4.6, "lineas": ["Parece *normal*,", "¿verdad?"], "voz": "Parece normal, ¿verdad?"},
+    {"inicio": 4.6, "fin": 7.1, "lineas": ["…pero *NO PARA*", "de salir…"], "voz": "Pero no para de salir…"},
+    {"inicio": 7.1, "fin": 10.1, "lineas": ["*6,245 m*"], "estilo": "grande", "voz": "¡Seis metros!"},
+    {"inicio": 7.3, "fin": 10.1, "lineas": ["La *más larga* del", "mundo (Guinness)"], "posicion": "debajo"}
+  ]
+}
