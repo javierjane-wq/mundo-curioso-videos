@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.5,  "lineas": ["Una *bombilla*", "de *100 vatios*…"], "voz": "Mira esta bombilla de cien vatios."},
+    {"inicio": 2.5,  "fin": 5.1,  "lineas": ["…da luz", "y mucho *calor*"], "voz": "Da luz y mucho calor."},
+    {"inicio": 5.1,  "fin": 7.5,  "lineas": ["Si la apagas…", "¿quién da el", "*mismo calor*?"], "voz": "Y si la apagas, ¿quién calienta igual?"},
+    {"inicio": 7.5,  "fin": 10.1, "lineas": ["*¡TÚ!*"], "estilo": "grande", "voz": "¡Tú!"},
+    {"inicio": 7.7,  "fin": 10.1, "lineas": ["En reposo, tu cuerpo", "da unos *100 W*"], "posicion": "debajo"}
+  ]
+}
