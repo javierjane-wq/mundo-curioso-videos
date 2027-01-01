@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.3,  "lineas": ["Un huevo en", "*VINAGRE*…"], "voz": "Metemos un huevo en vinagre."},
+    {"inicio": 2.3,  "fin": 4.6,  "lineas": ["Salen *burbujas*:", "el ácido disuelve", "la cáscara"], "voz": "Salen burbujas: el ácido se come la cáscara."},
+    {"inicio": 4.6,  "fin": 7.0,  "lineas": ["En unos *2 días*", "se queda", "sin cáscara…"], "voz": "En unos dos días, se queda desnudo."},
+    {"inicio": 7.0,  "fin": 10.1, "lineas": ["*¡REBOTA!*"], "estilo": "grande", "voz": "¡Y rebota!"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["Solo lo sujeta", "su *membrana*"], "posicion": "debajo"}
+  ]
+}
