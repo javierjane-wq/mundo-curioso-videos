@@ -1,0 +1,10 @@
+{
+  "etiqueta": "¿LO SABÍAS?",
+  "textos": [
+    {"inicio": 0,    "fin": 2.6,  "lineas": ["Este *ELEFANTE*", "va a cruzar un río"], "voz": "Este elefante va a cruzar un río."},
+    {"inicio": 2.6,  "fin": 5.0,  "lineas": ["Se mete en el agua", "*más y más*…"], "voz": "Se mete en el agua, más y más..."},
+    {"inicio": 5.0,  "fin": 7.0,  "lineas": ["…¡y desaparece", "*bajo el agua*!"], "voz": "¡Y de pronto, desaparece!"},
+    {"inicio": 7.0,  "fin": 10.1, "lineas": ["*¡SNORKEL!*"], "estilo": "grande", "voz": "¡Bucea con tubo!"},
+    {"inicio": 7.2,  "fin": 10.1, "lineas": ["Usa la *trompa* como", "tubo para respirar"], "posicion": "debajo"}
+  ]
+}
